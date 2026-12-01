@@ -1,3 +1,19 @@
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.utils.toArray(".beat h2").forEach(function (heading) {
+  gsap.from(heading, {
+    opacity: 0,
+    y: 40,
+    duration: 0.8,
+    ease: "power2.out",
+    scrollTrigger: {
+      trigger: heading,
+      start: "top 80%", // the heading's top meets 80% down the screen
+      markers: false, // DELETE BEFORE YOU PUBLISH
+    },
+  });
+});
+
 const openD4 = document.querySelector("#openD4");
 
 document.querySelector("#buttonD4").addEventListener("click", function () {
