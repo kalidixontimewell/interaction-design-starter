@@ -14,10 +14,6 @@ gsap.utils.toArray(".beat h2").forEach(function (heading) {
   });
 });
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
-<script src="js/main.js"></script>
-
 const openD4 = document.querySelector("#openD4");
 
 document.querySelector("#buttonD4").addEventListener("click", function () {
