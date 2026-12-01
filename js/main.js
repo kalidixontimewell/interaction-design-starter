@@ -1,6 +1,6 @@
 gsap.registerPlugin(ScrollTrigger);
 
-gsap.utils.toArray(".beat h2").forEach(function (heading) {
+gsap.utils.toArray(".beat h1").forEach(function (heading) {
   gsap.from(heading, {
     opacity: 0,
     y: 40,

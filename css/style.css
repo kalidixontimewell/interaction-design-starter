@@ -31,6 +31,16 @@ h1 {
   line-height: 1.1;
 }
 
+#chapter-1-title-screen img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+#chapter-2-introduction {
+  padding-top: 10rem;
+}
+
 /* SKELETON PAGE */
 .chapter {
   border-bottom: 3px solid var(--ink);  /* where each chapter ends */
