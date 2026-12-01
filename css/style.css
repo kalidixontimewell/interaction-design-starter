@@ -1,7 +1,7 @@
 /* COLOURS: placeholders. Change them to your own palette. */
 :root {
-  --ink:    #9a0b0b;   /* text */
-  --paper:  #0095DC;   /* page background */
+  --ink:    #C0C0C0;   /* text */
+  --paper:  #15398f;   /* page background */
   --accent: #6277e0;   /* links, and anything you want to stand out */
 }
 
@@ -38,7 +38,11 @@ h1 {
 }
 
 #chapter-2-introduction {
-  padding-top: 10rem;
+  padding-top: 12rem;
+}
+
+#beat-04-HIW {
+  padding-top: 12rem;
 }
 
 /* SKELETON PAGE */
@@ -47,7 +51,7 @@ h1 {
 }
 
 .chapter-5-glossary {
-  color: #32a852;
+  color: #C0C0C0;
 }
 
 .glossarybuttons {
