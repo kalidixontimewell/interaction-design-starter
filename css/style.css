@@ -32,9 +32,10 @@ h1 {
 }
 
 #chapter-1-title-screen img {
-  object-fit: cover;
+  /* object-fit: cover; */
   width: 100%;
   height: 100%;
+  position: sticky;
 }
 
 #chapter-2-introduction {
@@ -54,19 +55,19 @@ h1 {
   color: #C0C0C0;
 }
 
-.glossarybuttons {
-  min-height: 10svh;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  scale: 150%;
+.definition-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  text-align: center;
+ 
 }
 
 .beat {
   position: relative;                     /* in front of a held picture */
   min-height: 10svh;                     /* one screen per beat until proven o*/
 }
+
 .beat,
 footer {
   max-width: 50rem;                       /* keeps lines of text short */
