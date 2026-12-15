@@ -14,6 +14,18 @@ gsap.utils.toArray(".beat h1").forEach(function (heading) {
   });
 });
 
+const postcard = document.querySelector("#postcard");
+
+document.querySelector("#d4-pop-up") .addEventListener("click", function () {
+    opd4.showModal();
+  });
+
+document
+  .querySelector("#cld4")
+  .addEventListener("click", function () {
+    opd4.close();
+  });
+
 const openD4 = document.querySelector("#openD4");
 
 document.querySelector("#buttonD4").addEventListener("click", function () {
