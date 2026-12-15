@@ -57,19 +57,65 @@ h1 {
 }
 
 .chapt5char {
-  display: flex;
-  line-height: 5;
+  display: grid;
+  grid-template-columns:1fr 1fr 5fr;
+  line-height: 1;
   box-sizing: border-box;
-  flex-direction: row;
-  gap: 25px;
-  justify-content: center;
+  gap: 5px;
+  text-align: center;
+  background-color: #c4c3cf;
+  border: 1px solid #c4c3cf;
+  padding: 8px 8px;
+  width: 800px;
+  margin: 0 auto;
 }
 
 .character {
+  display: grid;
+  grid-template-columns:1fr 1fr 5fr;
+  line-height: 1;
+  box-sizing: border-box;
+  gap: 5px;
+  text-align: center;
+  padding: 5px 5px;
+  width: 800px;
   background-color: #b182c5;
   border: 1px solid #b182c5;
+  width: 200px;
   border-radius: 8px;
-  padding: 5px 16px;
+  justify-content: center;
+}
+
+.origin {
+  display: grid;
+  grid-template-columns:1fr 1fr 5fr;
+  line-height: 1;
+  box-sizing: border-box;
+  gap: 5px;
+  text-align: center;
+  padding: 5px 5px;
+  width: 800px;
+  background-color: #b182c5;
+  border: 1px solid #b182c5;
+  width: 200px;
+  border-radius: 8px;
+  justify-content: center;
+}
+
+.background {
+  display: grid;
+  grid-template-columns:1fr 1fr 5fr;
+  line-height: 1;
+  box-sizing: border-box;
+  gap: 5px;
+  text-align: center;
+  padding: 5px 5px;
+  width: 800px;
+  background-color: #b182c5;
+  border: 1px solid #b182c5;
+  width: 200px;
+  border-radius: 8px;
+  justify-content: center;
 }
 
 /* SKELETON PAGE */
