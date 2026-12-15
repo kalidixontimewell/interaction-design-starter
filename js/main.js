@@ -14,9 +14,9 @@ gsap.utils.toArray(".beat h1").forEach(function (heading) {
   });
 });
 
-const postcard = document.querySelector("#postcard");
+const opd4 = document.querySelector("#opd4");
 
-document.querySelector("#d4-pop-up") .addEventListener("click", function () {
+document.querySelector("#d4-pop-up").addEventListener("click", function () {
     opd4.showModal();
   });
 
@@ -25,6 +25,18 @@ document
   .addEventListener("click", function () {
     opd4.close();
   });
+
+ const opd6 = document.querySelector("#opd6");
+
+document.querySelector("#d6-pop-up").addEventListener("click", function () {
+    opd6.showModal();
+  });
+
+document
+  .querySelector("#cld6")
+  .addEventListener("click", function () {
+    opd6.close();
+  }); 
 
 const openD4 = document.querySelector("#openD4");
 
